@@ -70,5 +70,5 @@
 
 
 
-Son Güncelleme: 28-12-2026 03:25:57
+Son Güncelleme: 29-12-2026 03:27:57
 </details>
